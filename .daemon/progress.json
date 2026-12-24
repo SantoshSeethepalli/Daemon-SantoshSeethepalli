@@ -2,20 +2,20 @@
  "app": "daemon",
  "v": 2,
  "epoch": 0,
- "saved": "2026-12-24T14:54:13.682Z",
+ "saved": "2026-12-24T14:55:01.501Z",
  "login": "SantoshSeethepalli",
  "ts": {
   "last": 1798120884975,
   "hldpg": 1798120972153,
   "prob": 1798120839964,
   "ghidx": 1798098267222,
-  "ws:tictactoe": 1798124053680
+  "ws:tictactoe": 1798124056405
  },
  "data": {
   "lld:ghidx": "{\"dirs\":{}}",
   "lld:hldpg": "{\"done\":{},\"seen\":{\"c1-lights\":true},\"ch:c1-lights\":{\"parts\":[{\"id\":\"users-10e8\",\"kind\":\"users\",\"x\":-12,\"z\":0,\"cfg\":{},\"down\":0,\"an\":null,\"boots\":[],\"nextEval\":0,\"flushFrac\":null,\"primaryDown\":false,\"flushAt\":null,\"backlog\":0,\"_over\":0},{\"id\":\"server-286f\",\"kind\":\"server\",\"x\":0,\"z\":0,\"cfg\":{\"n\":1},\"down\":0,\"an\":null,\"boots\":[],\"nextEval\":0,\"flushFrac\":null,\"primaryDown\":false,\"flushAt\":null,\"backlog\":0,\"_over\":0},{\"id\":\"db-3i94\",\"kind\":\"db\",\"x\":9,\"z\":0,\"cfg\":{\"rep\":0,\"shards\":1,\"readRep\":true},\"down\":0,\"an\":null,\"boots\":[],\"nextEval\":0,\"flushFrac\":null,\"primaryDown\":false,\"flushAt\":null,\"backlog\":0,\"_over\":0,\"_acc\":0}],\"links\":[{\"from\":\"users-10e8\",\"to\":\"server-286f\"},{\"from\":\"server-286f\",\"to\":\"db-3i94\"}]}}",
   "lld:last": "\"h-approach\"",
   "lld:prob": "{\"tictactoe\":\"revealed\",\"jp-payment-methods\":\"attempted\",\"jp-employee-hierarchy\":\"attempted\"}",
-  "lld:ws:tictactoe": "{\"files\":{\"TicTacToe.java\":\"// Tic-Tac-Toe on an N x N board.\\n// Implement the API below. Main.java (locked) calls exactly these signatures.\\n// X always moves first. Aim for O(1) win detection per move.\\n\\nenum Symbol { X, O }\\n\\nenum GameState { IN_PROGRESS, X_WON, O_WON, DRAW }\\n\\nclass Game {\\n\\n    Game(int n) {\\n        // TODO\\n    }\\n\\n    /** Places the current player's symbol and returns the new state.\\n     *  Out of bounds or occupied cell: IllegalArgumentException.\\n     *  Game already over: IllegalStateException. */\\n    GameState move(int row, int col) {\\n        throw new UnsupportedOperationException(\\\"Game.move\\\");\\n    }\\n\\n    Symbol currentPlayer() {\\n        throw new UnsupportedOperationException(\\\"Game.currentPlayer\\\");\\n    }\\n\\n    GameState state() {\\n        throw new UnsupportedOperationException(\\\"Game.state\\\");\\n    }\\n}\\n\"},\"notes\":\"## 1. Requirements\\nFunctional:\\n-\\nNon-functional:\\n-\\nOut of scope:\\n-\\n\\n## 2. Entities (nouns → classes, verbs → methods)\\n-\\n\\n## 4. Key patterns (only where something varies)\\n-\\n\\n## 7. Concurrency (shared state, how it's guarded)\\n-\\n\",\"dia\":{\"nodes\":[],\"edges\":[]},\"step\":0,\"time\":0,\"hints\":0,\"mode\":\"coach\",\"voice\":true,\"auto\":true,\"last\":null,\"guided\":true,\"man\":{},\"stime\":{},\"mine\":true}"
+  "lld:ws:tictactoe": "{\"files\":{\"TicTacToe.java\":\"// Tic-Tac-Toe on an N x N board.\\n// Implement the API below. Main.java (locked) calls exactly these signatures.\\n// X always moves first. Aim for O(1) win detection per move.\\n\\nenum Symbol { X, O }\\n\\nenum GameState { IN_PROGRESS, X_WON, O_WON, DRAW }\\n\\nclass Game {\\n\\n    Game(int n) {\\n        // TODO\\n    }\\n\\n    /** Places the current player's symbol and returns the new state.\\n     *  Out of bounds or occupied cell: IllegalArgumentException.\\n     *  Game already over: IllegalStateException. */\\n    GameState move(int row, int col) {\\n        throw new UnsupportedOperationException(\\\"Game.move\\\");\\n    }\\n\\n    Symbol currentPlayer() {\\n        throw new UnsupportedOperationException(\\\"Game.currentPlayer\\\");\\n    }\\n\\n    GameState state() {\\n        throw new UnsupportedOperationException(\\\"Game.state\\\");\\n    }\\n}\\n\"},\"notes\":\"## 1. Requirements\\nFunctional:\\n-\\nNon-functional:\\n-\\nOut of scope:\\n-\\n\\n## 2. Entities (nouns → classes, verbs → methods)\\n-\\n\\n## 4. Key patterns (only where something varies)\\n-\\n\\n## 7. Concurrency (shared state, how it's guarded)\\n-\\n\",\"dia\":{\"nodes\":[],\"edges\":[]},\"step\":0,\"time\":0,\"hints\":0,\"mode\":\"coach\",\"voice\":false,\"auto\":true,\"last\":null,\"guided\":true,\"man\":{},\"stime\":{},\"mine\":true}"
  }
 }
